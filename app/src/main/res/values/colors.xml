@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_teal">#FF1B6B5C</color>
+    <color name="secondary_blue">#FF1E5C8A</color>
+    <color name="surface_light">#FFF5F8F7</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,165 @@
+<resources>
+    <string name="app_name">शाला हाज़िरी</string>
+    <string name="school_full_name">शासकीय उच्चतर माध्यमिक शाला पिपलोद खास</string>
+    <string name="app_subtitle">दैनिक अनुपस्थिति व अभिभावक कॉल प्रणाली</string>
+
+    <!-- Splash & Auth -->
+    <string name="login_title">शिक्षक व प्राचार्य लॉगिन</string>
+    <string name="login_subtitle">कृपया अपने स्कूल से जुड़े Google खाते से प्रवेश करें</string>
+    <string name="btn_google_sign_in">Google से साइन इन करें</string>
+    <string name="btn_continue">जारी रखें</string>
+    <string name="btn_switch_account">खाता बदलें</string>
+    <string name="btn_logout">लॉग आउट</string>
+    <string name="logout_confirm_title">लॉग आउट की पुष्टि</string>
+    <string name="logout_confirm_msg">क्या आप वाकई इस खाते से लॉग आउट करना चाहते हैं?</string>
+    <string name="auth_selected_account">चयनित खाता</string>
+    <string name="auth_verifying">खाते की जांच हो रही है…</string>
+    <string name="auth_no_permission">आपको अनुमति नहीं है</string>
+    <string name="auth_no_permission_desc">यह ईमेल विद्यालय के स्टाफ़ सूची में दर्ज नहीं है। कृपया प्राचार्य से अपना ईमेल जोड़ने के लिए कहें।</string>
+    <string name="auth_error_cancelled">साइन इन रद्द किया गया। कृपया दोबारा प्रयास करें।</string>
+    <string name="auth_error_generic">साइन इन में समस्या आई। कृपया इंटरनेट जांचकर दोबारा प्रयास करें।</string>
+
+    <!-- Offline & Common -->
+    <string name="offline_banner">इंटरनेट बंद है — बदलाव ऑफ़लाइन सेव हो रहे हैं</string>
+    <string name="saved_confirmation">सेव हो गया</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="save">सेव करें</string>
+    <string name="delete">हटाएँ</string>
+    <string name="edit">बदलें</string>
+    <string name="add">जोड़ें</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="close">बंद करें</string>
+    <string name="retry">दोबारा प्रयास करें</string>
+    <string name="loading">लोड हो रहा है…</string>
+    <string name="back_cd">पीछे जाएँ</string>
+    <string name="demo_badge">डेमो (नकली)</string>
+
+    <!-- Role labels -->
+    <string name="role_admin">प्राचार्य (एडमिन)</string>
+    <string name="role_teacher">शिक्षक</string>
+
+    <!-- Home -->
+    <string name="home_absent_list_heading">सूची</string>
+    <string name="home_today_absent_count">आज अनुपस्थित: %1$d</string>
+    <string name="home_empty_absences">आज अभी तक कोई विद्यार्थी अनुपस्थित नहीं है।</string>
+    <string name="nav_settings">सेटिंग</string>
+    <string name="nav_recordings">रिकॉर्डिंग</string>
+    <string name="nav_reports">बच्चों का रिकॉर्ड</string>
+    <string name="account_menu_cd">खाता मेनू</string>
+    <string name="school_logo_cd">विद्यालय का प्रतीक चिह्न</string>
+
+    <!-- Class grades -->
+    <string name="grade_9">9वीं</string>
+    <string name="grade_10">10वीं</string>
+    <string name="grade_11">11वीं</string>
+    <string name="grade_12">12वीं</string>
+    <string name="class_title_format">कक्षा %1$s</string>
+    <string name="section_label_format">सेक्शन %1$s</string>
+    <string name="add_section">सेक्शन जोड़ें</string>
+    <string name="section_name_hint">सेक्शन का नाम (जैसे A, B, C)</string>
+    <string name="rename_section">सेक्शन का नाम बदलें</string>
+    <string name="delete_section">सेक्शन हटाएँ</string>
+    <string name="delete_section_empty_msg">क्या आप सेक्शन %1$s को हटाना चाहते हैं?</string>
+    <string name="delete_section_non_empty_msg">सावधान! सेक्शन %1$s में %2$d विद्यार्थी दर्ज हैं। इसे हटाने पर सेक्शन हट जाएगा। क्या आप वाकई हटाना चाहते हैं?</string>
+    <string name="section_students_count">%1$d विद्यार्थी</string>
+    <string name="empty_sections">कोई सेक्शन नहीं है। नया सेक्शन जोड़ने के लिए + दबाएँ।</string>
+
+    <!-- Student List & Form -->
+    <string name="add_student">विद्यार्थी जोड़ें</string>
+    <string name="edit_student">विद्यार्थी सुधारें</string>
+    <string name="student_name_label">विद्यार्थी का पूरा नाम *</string>
+    <string name="gender_label">लिंग *</string>
+    <string name="gender_boy">लड़का</string>
+    <string name="gender_girl">लड़की</string>
+    <string name="guardian_name_label">अभिभावक का नाम (वैकल्पिक)</string>
+    <string name="guardian_phone_label">अभिभावक का मोबाइल नंबर (10 अंक) *</string>
+    <string name="roll_no_label">रोल नंबर (वैकल्पिक)</string>
+    <string name="pick_from_contacts">फ़ोन कॉन्टैक्ट्स से चुनें</string>
+    <string name="contacts_permission_denied">कॉन्टैक्ट चुनने के लिए अनुमति आवश्यक है। कृपया नंबर हाथ से दर्ज करें।</string>
+    <string name="contacts_no_phone">चुने गए कॉन्टैक्ट में 10 अंकों का मोबाइल नंबर नहीं मिला।</string>
+    <string name="search_students_hint">नाम या रोल नंबर खोजें…</string>
+    <string name="reset_all_present">सभी उपस्थित करें</string>
+    <string name="reset_all_present_msg">क्या आप आज की सभी अनुपस्थिति हटाकर सभी विद्यार्थियों को उपस्थित करना चाहते हैं?</string>
+    <string name="absent_badge">अनुपस्थित</string>
+    <string name="empty_students">इस कक्षा में अभी कोई विद्यार्थी नहीं है। जोड़ने के लिए + दबाएँ।</string>
+    <string name="delete_student_title">विद्यार्थी हटाएँ</string>
+    <string name="delete_student_msg">क्या आप %1$s को सूची से हटाना चाहते हैं?</string>
+    <string name="late_call_warning_title">कॉल का समय निकल चुका है</string>
+    <string name="late_call_warning_msg">आज के दैनिक कॉल का समय (%1$s) निकल चुका है। क्या आप फिर भी अनुपस्थिति बदलना चाहते हैं?</string>
+    <string name="err_name_required">कृपया विद्यार्थी का नाम लिखें।</string>
+    <string name="err_phone_invalid">कृपया 10 अंकों का सही भारतीय मोबाइल नंबर लिखें।</string>
+    <string name="err_duplicate_student">इसी नाम और नंबर का विद्यार्थी इस कक्षा में पहले से मौजूद है।</string>
+    <string name="roll_format">रोल: %1$s</string>
+
+    <!-- Call Status & Details -->
+    <string name="status_none">प्रतीक्षारत</string>
+    <string name="status_queued">कतार में</string>
+    <string name="status_calling">कॉल जारी</string>
+    <string name="status_answered">उत्तर मिला</string>
+    <string name="status_no_answer">उत्तर नहीं</string>
+    <string name="status_failed">विफल</string>
+    <string name="dash">—</string>
+    <string name="absence_detail_title">अनुपस्थिति विवरण</string>
+    <string name="parent_reply_label">अभिभावक का पूरा उत्तर</string>
+    <string name="call_attempts_label">कॉल प्रयास: %1$d</string>
+    <string name="call_recording_label">कॉल रिकॉर्डिंग</string>
+    <string name="recording_unavailable">रिकॉर्डिंग उपलब्ध नहीं है</string>
+    <string name="recording_demo_note">यह डेमो (नकली) डेटा है — वास्तविक ऑडियो उपलब्ध नहीं है।</string>
+    <string name="play_audio">चलाएँ</string>
+    <string name="pause_audio">रोकें</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग</string>
+    <string name="settings_read_only_note">केवल प्राचार्य (एडमिन) सेटिंग और स्टाफ़ बदल सकते हैं।</string>
+    <string name="daily_call_time">दैनिक कॉल समय</string>
+    <string name="calls_enabled_label">स्वचालित कॉल चालू रखें</string>
+    <string name="skip_sunday_label">रविवार को कॉल न करें</string>
+    <string name="holidays_heading">छुट्टियों की तारीख़ें</string>
+    <string name="add_holiday">छुट्टी जोड़ें</string>
+    <string name="delete_holiday_msg">क्या आप %1$s की छुट्टी हटाना चाहते हैं?</string>
+    <string name="no_holidays">कोई छुट्टी दर्ज नहीं है।</string>
+    <string name="retry_count_label">उत्तर न मिलने पर दोबारा प्रयास (0-3)</string>
+    <string name="retry_gap_label">प्रयासों के बीच अंतर (मिनट)</string>
+    <string name="script_heading">कॉल संदेश (स्क्रिप्ट)</string>
+    <string name="script_fixed_start">शुरुआत (निश्चित): यह कॉल रिकॉर्ड की जा रही है।</string>
+    <string name="script_fixed_end">अंत (निश्चित): आपका उत्तर दर्ज कर लिया गया है, धन्यवाद।</string>
+    <string name="script_preview_label">पूरा संदेश पूर्वावलोकन</string>
+    <string name="start_calls_now">अभी कॉल शुरू करें</string>
+    <string name="start_calls_confirm_msg">आज %1$d अनुपस्थित विद्यार्थियों के अभिभावकों को कॉल करने के लिए कतार शुरू की जाएगी। क्या आप आगे बढ़ना चाहते हैं?</string>
+    <string name="calls_queued_msg">आज के %1$d कॉल कतार में लगा दिए गए हैं।</string>
+    <string name="call_run_status_label">आज के कॉल की स्थिति: %1$s</string>
+    <string name="call_run_idle">तैयार</string>
+    <string name="call_run_queued">कतार में</string>
+    <string name="call_run_running">कॉल चल रहे हैं</string>
+    <string name="call_run_done">पूर्ण</string>
+    <string name="staff_management_heading">स्टाफ़ प्रबंधन (केवल प्राचार्य)</string>
+    <string name="staff_email_label">शिक्षक का Google ईमेल</string>
+    <string name="staff_name_label">शिक्षक का नाम</string>
+    <string name="add_teacher">शिक्षक जोड़ें</string>
+    <string name="delete_teacher_title">शिक्षक हटाएँ</string>
+    <string name="delete_teacher_msg">क्या आप %1$s को स्टाफ़ सूची से हटाना चाहते हैं?</string>
+    <string name="err_email_invalid">कृपया सही ईमेल पता लिखें।</string>
+    <string name="demo_data_section">परीक्षण हेतु डेमो डेटा (केवल प्राचार्य)</string>
+    <string name="fill_demo_data">डेमो डेटा भरें</string>
+    <string name="clear_demo_data">डेमो डेटा हटाएँ</string>
+    <string name="demo_data_added">डेमो विद्यार्थी और नकली उत्तर जोड़े गए।</string>
+    <string name="demo_data_cleared">सभी डेमो डेटा हटा दिए गए।</string>
+
+    <!-- Recordings -->
+    <string name="recordings_title">रिकॉर्डिंग</string>
+    <string name="filter_all_dates">सभी तारीख़ें</string>
+    <string name="filter_today">आज</string>
+    <string name="filter_pick_date">तारीख़ चुनें</string>
+    <string name="filter_all_classes">सभी कक्षाएँ</string>
+    <string name="empty_recordings">चुने गए फ़िल्टर के लिए कोई रिकॉर्डिंग या कॉल विवरण नहीं मिला।</string>
+
+    <!-- Reports -->
+    <string name="reports_title">बच्चों का रिकॉर्ड</string>
+    <string name="tab_week">हफ़्ता</string>
+    <string name="tab_month">महीना</string>
+    <string name="export_csv">CSV साझा करें</string>
+    <string name="absent_days_count">%1$d दिन अनुपस्थित</string>
+    <string name="high_absence_badge">सप्ताह में 3+ दिन अनुपस्थित</string>
+    <string name="empty_reports">इस अवधि में कोई अनुपस्थिति दर्ज नहीं है।</string>
+    <string name="csv_no_data">निर्यात करने के लिए कोई रिकॉर्ड नहीं है।</string>
+</resources>

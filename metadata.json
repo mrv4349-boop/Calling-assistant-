@@ -1,0 +1,6 @@
+{
+  "name": "शाला हाज़िरी",
+  "description": "शासकीय उच्चतर माध्यमिक शाला पिपलोद खास के लिए अनुपस्थिति और अभिभावक कॉल प्रबंधन ऐप।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

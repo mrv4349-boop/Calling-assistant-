@@ -1,0 +1,353 @@
+{
+  "entities": {
+    "SchoolSettings": {
+      "title": "SchoolSettings",
+      "description": "Configuration for the school daily absence calling schedule and script.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Official school name in Hindi."
+        },
+        "callTime": {
+          "type": "string",
+          "description": "Daily scheduled call time in HH:mm (24h Asia/Kolkata)."
+        },
+        "callsEnabled": {
+          "type": "boolean",
+          "description": "Whether automated absence calls are enabled."
+        },
+        "skipSunday": {
+          "type": "boolean",
+          "description": "Whether to skip calling on Sundays."
+        },
+        "holidays": {
+          "type": "array",
+          "description": "List of YYYY-MM-DD holiday dates to skip calling."
+        },
+        "retryCount": {
+          "type": "integer",
+          "description": "Number of retry attempts (0-3) if unanswered."
+        },
+        "retryGapMin": {
+          "type": "integer",
+          "description": "Gap in minutes between retry attempts."
+        },
+        "scriptTemplate": {
+          "type": "string",
+          "description": "Hindi call script template with {school}, {relation}, {student}, {verb} placeholders."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        },
+        "updatedBy": {
+          "type": "string",
+          "description": "Email of the admin who last updated settings."
+        }
+      },
+      "required": [
+        "name",
+        "callTime",
+        "callsEnabled",
+        "skipSunday",
+        "holidays",
+        "retryCount",
+        "retryGapMin",
+        "scriptTemplate",
+        "updatedAt",
+        "updatedBy"
+      ]
+    },
+    "StaffMember": {
+      "title": "StaffMember",
+      "description": "Authorized principal (admin) or teacher email account.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "description": "Lowercase staff email address matching document ID."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin", "teacher"],
+          "description": "Staff role."
+        },
+        "name": {
+          "type": "string",
+          "description": "Staff display name."
+        },
+        "uid": {
+          "type": "string",
+          "description": "Optional Firebase Auth UID."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["email", "role", "name", "createdAt"]
+    },
+    "SchoolClass": {
+      "title": "SchoolClass",
+      "description": "School grade 9 to 12.",
+      "type": "object",
+      "properties": {
+        "grade": {
+          "type": "integer",
+          "description": "Class grade number (9 to 12)."
+        },
+        "hasSections": {
+          "type": "boolean",
+          "description": "Whether the class is divided into sections."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["grade", "hasSections", "createdAt"]
+    },
+    "ClassSection": {
+      "title": "ClassSection",
+      "description": "Section within a class (e.g., A, B, C).",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Section name."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["name", "createdAt"]
+    },
+    "Student": {
+      "title": "Student",
+      "description": "Enrolled student record with masked guardian phone display.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Student full name."
+        },
+        "gender": {
+          "type": "string",
+          "enum": ["boy", "girl"],
+          "description": "Student gender used for Hindi relation and verb."
+        },
+        "guardianName": {
+          "type": "string",
+          "description": "Optional parent or guardian name."
+        },
+        "guardianPhone": {
+          "type": "string",
+          "description": "Indian mobile number in +91XXXXXXXXXX format."
+        },
+        "rollNo": {
+          "type": "string",
+          "description": "Optional roll number."
+        },
+        "grade": {
+          "type": "integer",
+          "description": "Class grade (9 to 12)."
+        },
+        "sectionId": {
+          "type": "string",
+          "description": "Optional section document ID if class has sections."
+        },
+        "active": {
+          "type": "boolean",
+          "description": "Whether student is currently active."
+        },
+        "demoData": {
+          "type": "boolean",
+          "description": "True only when created by admin demo data generator."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "name",
+        "gender",
+        "guardianPhone",
+        "grade",
+        "active",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AbsenceRecord": {
+      "title": "AbsenceRecord",
+      "description": "Daily student absence record and backend call outcome.",
+      "type": "object",
+      "properties": {
+        "date": {
+          "type": "string",
+          "description": "Absence date in YYYY-MM-DD (Asia/Kolkata)."
+        },
+        "studentId": {
+          "type": "string",
+          "description": "Referenced student document ID."
+        },
+        "studentName": {
+          "type": "string",
+          "description": "Snapshot of student name at marking time."
+        },
+        "gender": {
+          "type": "string",
+          "enum": ["boy", "girl"],
+          "description": "Snapshot of student gender."
+        },
+        "guardianPhone": {
+          "type": "string",
+          "description": "Snapshot of guardian phone in +91XXXXXXXXXX format."
+        },
+        "grade": {
+          "type": "integer",
+          "description": "Class grade (9 to 12)."
+        },
+        "sectionId": {
+          "type": "string",
+          "description": "Optional section document ID."
+        },
+        "markedBy": {
+          "type": "string",
+          "description": "Staff email who marked the student absent."
+        },
+        "markedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        },
+        "callStatus": {
+          "type": "string",
+          "enum": ["none", "queued", "calling", "answered", "no_answer", "failed"],
+          "description": "Call status updated by backend."
+        },
+        "attempts": {
+          "type": "integer",
+          "description": "Number of call attempts made."
+        },
+        "reasonText": {
+          "type": "string",
+          "description": "Full parent reply text."
+        },
+        "summary": {
+          "type": "string",
+          "description": "Short summary of parent reply."
+        },
+        "recordingUrl": {
+          "type": "string",
+          "description": "URL of call recording audio."
+        },
+        "callEndedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp when call completed."
+        },
+        "demoData": {
+          "type": "boolean",
+          "description": "True only when created by admin demo data generator."
+        }
+      },
+      "required": [
+        "date",
+        "studentId",
+        "studentName",
+        "gender",
+        "guardianPhone",
+        "grade",
+        "markedBy",
+        "markedAt",
+        "callStatus",
+        "attempts"
+      ]
+    },
+    "CallRun": {
+      "title": "CallRun",
+      "description": "Daily call queue status document for backend execution.",
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["idle", "queued", "running", "done"],
+          "description": "Daily call run execution state."
+        },
+        "requestedBy": {
+          "type": "string",
+          "description": "Staff email that triggered the call run."
+        },
+        "totalCalls": {
+          "type": "integer",
+          "description": "Number of absent students queued for calls."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["status", "requestedBy", "totalCalls", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/school/{docId}": {
+      "schema": { "$ref": "#/entities/SchoolSettings" },
+      "description": "Singleton school/main configuration document."
+    },
+    "/staff/{email}": {
+      "schema": { "$ref": "#/entities/StaffMember" },
+      "description": "Authorized staff members keyed by lowercase email."
+    },
+    "/classes/{classId}": {
+      "schema": { "$ref": "#/entities/SchoolClass" },
+      "description": "School classes (grades 9 to 12)."
+    },
+    "/classes/{classId}/sections/{sectionId}": {
+      "schema": { "$ref": "#/entities/ClassSection" },
+      "description": "Sections inside a class."
+    },
+    "/students/{studentId}": {
+      "schema": { "$ref": "#/entities/Student" },
+      "description": "All enrolled students."
+    },
+    "/absences/{absenceId}": {
+      "schema": { "$ref": "#/entities/AbsenceRecord" },
+      "description": "Daily student absences keyed as {date}_{studentId}."
+    },
+    "/callRuns/{date}": {
+      "schema": { "$ref": "#/entities/CallRun" },
+      "description": "Daily backend call run trigger keyed as YYYY-MM-DD."
+    }
+  }
+}
